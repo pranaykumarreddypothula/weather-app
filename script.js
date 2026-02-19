@@ -16,7 +16,8 @@ function getWeather(){
         .then(res => res.json())
         .then(data => {
             if (data.cod == 404) {
-                cityBox.innerText = "City not found 😢";
+                cityBox.innerText = "City not found !!!";
+                ciyBox.style.color = "red";
                 conditionBox.innerText = "";
                 tempBox.innerText = "--°C";
                 return;
