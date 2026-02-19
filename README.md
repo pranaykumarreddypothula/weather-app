@@ -13,7 +13,7 @@ CSS3 – Styling & layout
 
 JavaScript (ES6) – Logic & API handling
 
-OpenWeatherMap API – Real-time weather data
+OpenWeatherMap API – Real-time weather data 🌩️
 
 GitHub Pages – Deployment
 
@@ -23,10 +23,8 @@ Search weather by city name
 
 Displays temperature, weather condition & location
 
-Responsive and lightweight
-
 Fast API-based data fetching
 
 👨‍💻 Built By
 
-Pranay Kumar Reddy Pothula
+Pranay Kumar Reddy ...
